@@ -1,0 +1,7 @@
+{
+  "name": "pale-horizon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pale Horizon: a deep-survey game for make.fun"
+}
